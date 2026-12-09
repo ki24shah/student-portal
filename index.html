@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <h2>Student Portal</h2>
+
+
+        <ul>
+            <li onclick="showDashboard()">Dashboard</li>
+            <li>
+                <div onclick="toggleMenu('academicsMenu')">
+                    Academics ▾
+                </div>
+
+
+
+                <ul id="academicsMenu" class="submenu">
+                    <li onclick="showCourses()">Courses & Units</li>
+                    <li onclick="showTimetable()">Timetable</li>
+                    <li onclick="showResults()">Examination Results</li>
+                    <li onclick="showTranscript()">Academic Transcript</li>
+                </ul>
+            </li>
+
+            <li>
+                <div onclick="toggleMenu('financeMenu')"> Finance ▾ </div>
+                <ul id="financeMenu" class="submenu">
+                    <li onclick="showFeeBalance()">Fee Balance</li>
+                    <li onclick="showPaymentHistory()">Payment History</li>
+                    <li onclick="showFeeStatement()">Fee Statement</li>
+                </ul>
+            </li>
+
+            <li>
+                <div onclick="toggleMenu('profileMenu')">Student Profile ▾
+                </div>
+                <ul id="profileMenu" class="submenu">
+                    <li onclick="showPersonalDetails()">Personal Details</li>
+                    <li onclick="showAccountSettings()">Account Settings</li>
+                </ul>
+            </li>
+
+
+            <li>
+                <div onclick="toggleMenu('communicationMenu')">Communication ▾ </div>
+                <ul id="communicationMenu" class="submenu">
+                    <li onclick="showAnnouncements()">Announcements</li>
+
+                    <li onclick="showNotifications()">Notifications
+                        <span class="notification-badge">3</span>
+                    </li>
+
+                </ul>
+            </li>
+
+
+            <li>
+                <div onclick="toggleMenu('servicesMenu')">Student Services ▾</div>
+                <ul id="servicesMenu" class="submenu">
+                    <li onclick="showServices()">Help & Support</li>
+                    <li onclick="showHelp()">Library Services</li>
+
+                </ul>
+            </li>
+
+
+            <li onclick="logout()">Logout</li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <div class="card profile-card">
+            <h2>Welcome, Jane Nyaboke!🌼</h2>
+            <p>Coursee: Bachelor of Business and Information Technology</p>
+            <p>Year of Study: Year 2 </p>
+
+        </div>
+
+
+        <div class="tophar">
+
+            <input type="text" placeholder="Search portal...">
+        </div>
+        <br>
+        <h1>Welcome, Student!</h1>
+        <br>
+        <p>Here is your student dashboard.</p>
+
+        <div class="cards">
+
+            <div class="card" onclick=" showCourses()">
+                <h3>My Courses</h3>
+                <p>View your registered units</p>
+            </div>
+
+            <div class="card" onclick=" showFeeBalance()">
+                <h3>Fee Balance</h3>
+                <p>Check your outstanding fees</p>
+            </div>
+
+            <div class="card" onclick=" showResults()">
+                <h3>Examination Results</h3>
+                <p>View your academic performance</p>
+            </div>
+
+            <div class="card" onclick=" showAnnouncements()">
+                <h3>Announcements</h3>
+                <p>Read university updates</p>
+            </div>
+            <div id="pageContent"></div>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
